@@ -1,16 +1,57 @@
-# React + Vite
+<p align="center">
+  <img src="docs/banner.svg" alt="IronPulse Fitness: gym website demo" width="100%" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <a href="https://ironpulse-fitness-orcin.vercel.app/"><b>View Live Demo →</b></a>
+</p>
 
-Currently, two official plugins are available:
+<p align="center">React · Vite · Tailwind CSS · Lucide Icons</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> [!NOTE]
+> This is a **sample website**. The gym name, trainers, timings and prices are fictional.
 
-## React Compiler
+## The problem it solves
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Gym visitors often message just to ask about fees and timings, then never follow up. This site answers those questions up front and turns interest into a detailed WhatsApp inquiry.
 
-## Expanding the ESLint configuration
+| Visitor asks | The website answers with |
+| :--- | :--- |
+| What are your fees? | Clear plans with monthly and 3-month pricing |
+| Are there ladies timings? | Separate ladies and gents schedules |
+| Which program suits me? | A 3-step Plan Finder |
+| Can I try it first? | A free trial form that opens WhatsApp |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Highlights
+
+<table>
+  <tr>
+    <td width="50%"><b>Plan Finder</b><br />Goal, group and time lead to a program, timing and fee.</td>
+    <td width="50%"><b>Smart booking</b><br />Selections carry into the trial form automatically.</td>
+  </tr>
+  <tr>
+    <td><b>Quick search</b><br />Jump straight to fees, timings or programs.</td>
+    <td><b>Filterable gallery</b><br />Category filters with a full-size photo view.</td>
+  </tr>
+  <tr>
+    <td><b>Responsive design</b><br />Separate hero images for mobile and desktop.</td>
+    <td><b>Lighter images</b><br />Photos compressed with Sharp and lazy loaded.</td>
+  </tr>
+</table>
+
+## Run locally
+
+```bash
+git clone https://github.com/mehreencodes/ironpulse-fitness.git
+cd ironpulse-fitness
+npm install
+npm run dev
+```
+
+To use it for a real gym, update the WhatsApp number and address in `src/data/site.js`, the timings in `src/data/schedule.js` and the programs in `src/data/programs.js`. Plan prices are in `src/components/Plans.jsx` and `PlanFinder.jsx`.
+
+---
+
+<p align="center">
+  Designed and built by <a href="https://github.com/mehreencodes"><b>Mehreen Khalid</b></a>
+</p>
