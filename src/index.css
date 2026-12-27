@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0B0B0D;
+  --color-card: #17181C;
+  --color-lime: #C6FF00;
+  --color-snow: #F5F5F5;
+  --color-muted: #A1A1AA;
+  --font-heading: "Anton", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-ink text-snow font-body antialiased; }
+
+@theme {
+  --animate-rise: rise 0.8s ease-out both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
